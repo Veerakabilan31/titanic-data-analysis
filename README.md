@@ -13,9 +13,14 @@ Exploratory data analysis of the Titanic dataset using Python, Pandas and Matplo
 - Women survived at ~74% vs ~19% for men
 - Children (58%) survived far more than seniors (23%)
 - Port of embarkation looks important, but it is likely a side effect of class
+- ![Survival by class](Survival%20Rate%20by%20Ticket%20Class.png)
 
 ## Limitation
 177 missing ages were filled with the median, which creates an artificial spike at age 28.
 
 ## Tools
 Python, Pandas, NumPy, Matplotlib
+
+## How to Run
+-pip install numpy,pandas,matplotlib
+-Download the titanic dataset from kaggle
