@@ -22,5 +22,5 @@ Exploratory data analysis of the Titanic dataset using Python, Pandas and Matplo
 Python, Pandas, NumPy, Matplotlib
 
 ## How to Run
-pip install numpy,pandas,matplotlib
+pip install numpy,pandas,matplotlib.
 Download the titanic dataset from kaggle
